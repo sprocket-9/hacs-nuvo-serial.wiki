@@ -46,19 +46,6 @@ trigger:
     id: track_change
   - platform: state
     entity_id: media_player.your_player
-    to: idle
-    id: stoppedalias: "Nuvo Keypad - Now Playing Metadata"
-description: >-
-  Pushes currently playing track metadata and playback status
-  to Nuvo zone keypads. Clears display when playback stops.
-mode: restart
-trigger:
-  - platform: state
-    entity_id: media_player.your_player
-    attribute: media_title
-    id: track_change
-  - platform: state
-    entity_id: media_player.your_player
     to: playing
     id: resumed
   - platform: state
